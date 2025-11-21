@@ -1,0 +1,205 @@
+/* ------------------ PAGE HEADER ------------------ */
+.live-orders-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.left-section h1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+  color: #0d1b2a;
+}
+
+.left-section p {
+  margin: 4px 0 0;
+  font-size: 17px;
+  color: #6c7a89;
+}
+
+.right-section {
+  font-size: 15px;
+  background: #fff7e6;
+  padding: 6px 14px;
+  border-radius: 20px;
+  color: #ff8b00;
+  border: 1px solid #ffd6a1;
+}
+
+
+/* ------------------ CARD WRAPPER ------------------ */
+.orders-wrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+
+/* ------------------ ORDER CARD ------------------ */
+.order-card {
+  width: 360px;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  border: 1px solid #f1f1f1;
+}
+
+/* ------------------ TOP SECTION ------------------ */
+.order-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.order-card-left {
+    display: flex;
+}
+
+.order-card-left span{
+    margin-left: 10px;
+    padding-top: 6px
+}
+
+.order-card-left h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #0e1c37;
+}
+
+.order-id {
+  background: #eef2f7;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  color: #0e1c37;
+  font-weight: 500;
+}
+
+/* ------------------ STATUS PILL ------------------ */
+.order-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: capitalize;
+  background-color: orangered;
+}
+
+.order-status::before {
+  content: "🔔";
+  font-size: 13px;
+}
+
+.order-status.received {
+  background: #ffe9cc;
+  color: #ff8b00;
+}
+
+/* preparing */
+.order-status.preparing {
+  background: #ffe2d9;
+  color: #ff6b35;
+}
+.order-status.preparing::before {
+  content: "🍳";
+}
+
+/* ready */
+.order-status.ready {
+  background: #d8f6e2;
+  color: #00a74a;
+}
+.order-status.ready::before {
+  content: "🟢";
+}
+
+/* ------------------ TIME ------------------ */
+.order-time {
+  margin: 0;
+  color: #8b9bb1;
+  font-size: 15px;
+}
+
+/* ------------------ ITEM LIST ------------------ */
+.order-items {
+  border-top: 1px solid #e6e6e6;
+  padding-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+  color: #1a2b49;
+}
+
+.extra {
+  margin-top: 3px;
+  font-size: 13px;
+  color: #8b9bb1;
+}
+
+/* ------------------ TOTAL ------------------ */
+.order-total {
+  border-top: 1px solid #e6e6e6;
+  padding-top: 14px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.order-total span {
+  color: #ff7a00;
+}
+
+/* ------------------ BUTTONS ------------------ */
+.order-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.order-actions button {
+  flex: 1;
+  padding: 12px 0;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Accept button */
+.order-actions button:nth-child(1) {
+  background: #ff7a00;
+  color: #fff;
+  text-align: center;
+}
+
+/* Reject button */
+.order-actions button:nth-child(2) {
+  background: #faece4;
+  color: #7d7d7d;
+}
+
+/* Single button (Mark Ready / Mark Served) */
+.order-actions button:only-child {
+  background: #ff7a00;
+  color: #fff;
+}

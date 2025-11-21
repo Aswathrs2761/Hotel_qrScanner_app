@@ -1,0 +1,73 @@
+.dashboard_parent_div{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.dasboard_heading{
+    font-size: 32px;
+    font-weight: 600;
+
+}
+.dashboard_state_parent_div{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    height : 140px;
+     /* height : auto; */
+    }
+.dashboard_state_div{
+    width: 22%;
+    display: flex;
+    height: 100%;
+    border: 1px solid rgb(190, 194, 190);
+    border-radius: 7px;
+}
+.dashboard_state_inner_div{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    padding: 20px;
+    
+}
+.dashboard_state_inner_right_div{
+    width: 70%;
+    height: 100%;
+    display: flex; 
+    flex-direction: column;
+    gap: 20%;
+    align-items: flex-start;
+   
+}
+
+.dashboard_charts_parent_div{
+    height: 420px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+   
+}
+
+.dashboard_line_chart_div{
+    width: 49%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    /* justify-content:  */
+    padding : 20px;
+    border: 1px solid rgb(190, 194, 190);
+    border-radius: 7px;
+}
+.dashboard_line_chart_heading{
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.dashboard_recent_activity_parent_div{
+    min-height: 420px;
+    max-height: 550px;
+    overflow-y: scroll;
+    border: 1px solid rgb(190, 194, 190);
+    border-radius: 7px;
+}
+
